@@ -6,9 +6,9 @@ const SUBJECTS = [
     ruleNote: "Media ponderada directa (30% pràctiques + 30% parcial + 40% final). Participació fòrums transversal.",
     secondConvInfo: "2ª Convocatoria: Examen de recuperación según indicaciones de la asignatura.",
     items: [
-      { id: "prac", name: "Pràctiques (evaluación continua)", weight: 30, min: 0, hint: "Nota global a final de curso (25+5%)" },
-      { id: "parcial", name: "Parcial (3 o 10 nov)", weight: 30, min: 0, hint: "Problema disseny lògic + test + fòrums" },
-      { id: "final", name: "Final (16 gen)", weight: 40, min: 0, hint: "Test + Qüestions" }
+      { id: "prac", name: "Práctiques", weight: 30, min: 0, hint: "Nota global a final de curso (25+5%)" },
+      { id: "parcial", name: "Parcial", weight: 30, min: 0, hint: "Problema disseny lògic + test + fòrums" },
+      { id: "final", name: "Final", weight: 40, min: 0, hint: "Test + Qüestions" }
     ],
     evaluate(scores) {
       return standardEval(this, scores, { capIfMinFailed: null });
